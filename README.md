@@ -1,4 +1,4 @@
 # Portfolio Website
 
 Professional portfolio created by Vanessa Littler.
-Last updated & deployed Oct 2026.
+Last updated & deployed Dec 2026.
